@@ -49,7 +49,7 @@ My goal is to become a skilled software developer by continuously learning, prac
 |---|---|---|
 | 💼 JobFinder | Simple Job Search Website | HTML, CSS, JS |
 | 🎯 Online Quiz | Online Quiz Application | HTML, CSS, JS |
-| 🎮 Number Guessing Game | Interactive Number Game | HTML, CSS, JS |
+| 🎮 bus ticket booking system| online ticket booking  | HTML, CSS, JS |
 
 ---
 
