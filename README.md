@@ -33,7 +33,7 @@ My goal is to become a skilled software developer by continuously learning, prac
 
 ### Web Technologies
 - HTML5
-- CSS3
+- CSS
 - JavaScript
 
 ### Tools & Platforms
