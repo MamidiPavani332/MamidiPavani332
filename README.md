@@ -50,7 +50,6 @@ My goal is to become a skilled software developer by continuously learning, prac
 | 💼 JobFinder | Simple Job Search Website | HTML, CSS, JS |
 | 🎯 Online Quiz | Online Quiz Application | HTML, CSS, JS |
 | 🎮 Number Guessing Game | Interactive Number Game | HTML, CSS, JS |
-| 🏥 Hospital Management | Hospital Management Website | HTML, CSS, JS |
 
 ---
 
