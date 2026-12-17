@@ -1,97 +1,99 @@
-# 👋 Hi, I'm Mamidi Pavani!
+<div align="center">
 
-### 🎓 B.Tech 2nd Year Student | 💻 Aspiring Web Developer | 🚀 Future Software Engineer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:FF69B4,100:00C9FF&height=220&section=header&text=MAMIDI%20PAVANI&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=Aspiring%20Software%20Developer&descSize=20&descAlignY=65" width="100%"/>
 
-Welcome to my GitHub Profile! 💖
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=800&color=FF69B4&center=true&vCenter=true&width=600&lines=Hello+World!;Welcome+To+My+GitHub;B.Tech+Computer+Science+Student;Passionate+About+Technology;Dream+Big.+Code+Bigger."/>
 
-I'm a passionate B.Tech student who loves exploring new technologies, developing creative projects, and improving my programming skills. I enjoy learning how websites and applications work and turning my ideas into real-world projects.
-
-My goal is to become a skilled software developer by continuously learning, practicing, and building innovative projects.
+</div>
 
 ---
 
-## 🌟 About Me
+## 👩‍💻 ABOUT ME
 
-- 🎓 Currently pursuing B.Tech 2nd Year.
-- 💻 Interested in Web Development and Software Development.
-- 🌱 Currently learning HTML, CSS, JavaScript and Python.
-- 🚀 Developing beginner-friendly and creative mini projects.
-- 🧠 Interested in learning new programming languages and technologies.
-- 🎯 Focused on improving my coding and problem-solving skills.
-- 💡 Love creating attractive and user-friendly websites.
-- 🤝 Interested in collaborating on student projects.
-- 📚 Always excited to learn something new.
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
----
+- 🎓 B.Tech 2nd Year – CSE
+- 💻 Aspiring Software Developer
+- 🌱 Learning Programming & Web Development
+- 🚀 Interested in Innovative Technology
+- 🧠 Improving Problem-Solving Skills
+- 🎯 Future Software Engineer
+- 💜 Believe in Continuous Learning
 
-## 🛠️ My Technical Skills
-
-### Programming Languages
-- Python
-- JavaScript
-- C (Learning)
-
-### Web Technologies
-- HTML5
-- CSS
-- JavaScript
-
-### Tools & Platforms
-- Git
-- GitHub
-- Visual Studio Code
+<br clear="right"/>
 
 ---
 
-## 🚀 My Projects
+## 🛠️ TECH STACK
 
-| Project Name | Description | Technologies |
-|---|---|---|
-| 💼 JobFinder | Simple Job Search Website | HTML, CSS, JS |
-| 🎯 Online Quiz | Online Quiz Application | HTML, CSS, JS |
-| 🎮 bus ticket booking system| online ticket booking  | HTML, CSS, JS |
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=html,css,js,java,python,c,mysql,github,vscode&perline=5"/>
 
-## 📊 My Learning Goals
-
-- Improve programming skills.
-- Learn advanced JavaScript.
-- Understand Data Structures and Algorithms.
-- Develop responsive websites.
-- Learn Backend Development.
-- Build real-world applications.
-- Contribute to open-source projects.
+</div>
 
 ---
 
-## 💻 What I Love Doing
+## 📊 GITHUB STATISTICS
 
-- Creating attractive websites.
-- Learning new technologies.
-- Exploring creative project ideas.
-- Solving programming problems.
-- Building useful student projects.
-- Improving my technical knowledge.
+<div align="center">
 
----
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Mamidipavani332&show_icons=true&theme=radical&hide_border=true"/>
 
-## 🌐 Connect With Me
+<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Mamidipavani332&theme=radical&hide_border=true"/>
 
-- **GitHub:** [MamidiPavani332](https://github.com/MamidiPavani332)
+</div>
 
 ---
 
-## 💖 My Developer Quote
+## 🌈 MOST USED LANGUAGES
 
-"Every expert was once a beginner. Keep learning, keep building, and never stop believing in yourself!"
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mamidipavani332&layout=compact&theme=radical&hide_border=true"/>
+
+</div>
 
 ---
 
-### ✨ Thank You for Visiting My Profile!
+## 🚀 MY PROJECTS
 
-⭐ Thank you for visiting my GitHub profile.
+| Project | Description |
+|---|---|
+| 🏥 Hospital Management System | Hospital administration |
+| 📊 Student Analytics Platform | Student performance analysis |
+| 💻 Web Development | Creative web applications |
 
-💻 Keep Learning | 🚀 Keep Building | 🌟 Keep Growing
+---
 
-**Made with ❤️ by Mamidi Pavani**
+## 🎯 MY GOALS
+
+- 📚 Master Programming.
+- 🌐 Build Real-World Projects.
+- 💡 Improve Coding Skills.
+- 🤝 Contribute to Open Source.
+- 💼 Become a Professional Developer.
+
+---
+
+## 🌐 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://github.com/Mamidipavani332">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💜 MY MOTTO
+
+**Dream Big | Work Hard | Keep Coding | Never Stop Learning**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:FF69B4,100:00C9FF&height=120&section=footer" width="100%"/>
+
+</div>
