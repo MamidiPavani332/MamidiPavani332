@@ -1,46 +1,111 @@
+<!-- ================= HEADER ================= -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:FF69B4,100:00C9FF&height=220&section=header&text=MAMIDI%20PAVANI&fontSize=50&fontColor=ffffff&animation=fadeIn&desc=Aspiring%20Software%20Developer&descSize=20&descAlignY=65" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:090979,50:6A00F4,100:00D4FF&text=MAMIDI%20PAVANI&fontSize=55&fontColor=ffffff&animation=fadeIn&desc=ASPIRING%20SOFTWARE%20DEVELOPER&descSize=20&descAlignY=70"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=800&color=FF69B4&center=true&vCenter=true&width=600&lines=Hello+World!;Welcome+To+My+GitHub;B.Tech+Computer+Science+Student;Passionate+About+Technology;Dream+Big.+Code+Bigger."/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hey+There!+I'm+Pavani+%F0%9F%91%8B;B.Tech+Computer+Science+Student;Passionate+About+Technology;Future+Software+Engineer;Learn+%7C+Build+%7C+Innovate"/>
 
 </div>
 
 ---
 
+<!-- ================= ABOUT ME ================= -->
+
 ## 👩‍💻 ABOUT ME
 
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
+<img align="right" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-- 🎓 B.Tech 2nd Year – CSE
+Hello! I'm **Mamidi Pavani**.
+
+- 🎓 B.Tech 2nd Year – Computer Science Engineering
 - 💻 Aspiring Software Developer
-- 🌱 Learning Programming & Web Development
-- 🚀 Interested in Innovative Technology
+- 🌱 Learning Programming and Web Development
+- 🚀 Interested in Innovative Technologies
 - 🧠 Improving Problem-Solving Skills
-- 🎯 Future Software Engineer
-- 💜 Believe in Continuous Learning
+- 💡 Love Building Creative Projects
+- 🎯 Goal: Become a Professional Software Engineer
 
 <br clear="right"/>
 
 ---
 
-## 🛠️ TECH STACK
+<!-- ================= SKILLS ================= -->
+
+## ⚡ TECH STACK & TOOLS
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,java,python,c,mysql,github,vscode&perline=5"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,java,python,c,mysql,github,vscode&theme=dark&perline=5"/>
 
 </div>
 
 ---
 
+## 💻 DEVELOPMENT INTERESTS
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Web%20Development-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+<img src="https://img.shields.io/badge/Programming-8A2BE2?style=for-the-badge&logo=codeforces&logoColor=white"/>
+<img src="https://img.shields.io/badge/Problem%20Solving-FF69B4?style=for-the-badge&logo=thealgorithms&logoColor=white"/>
+<img src="https://img.shields.io/badge/Software%20Development-00C853?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+
+</div>
+
+---
+
+<!-- ================= PROJECTS ================= -->
+
+## 🚀 MY PROJECTS
+
+<table>
+<tr>
+<td width="50%">
+
+### 🏥 Hospital Management System
+
+A system designed to manage hospital operations, patients, doctors and appointments.
+
+</td>
+<td width="50%">
+
+### 📊 Student Analytics Platform
+
+An AI-powered platform for student performance tracking and academic analysis.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+### 💻 Web Development
+
+Creative web applications using modern development technologies.
+
+</td>
+<td width="50%">
+
+### 🌟 Future Projects
+
+Exploring new ideas and building innovative applications.
+
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ================= GITHUB STATS ================= -->
+
 ## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Mamidipavani332&show_icons=true&theme=radical&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Mamidipavani332&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
 
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Mamidipavani332&theme=radical&hide_border=true"/>
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Mamidipavani332&theme=tokyonight&hide_border=true"/>
 
 </div>
 
@@ -50,31 +115,36 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mamidipavani332&layout=compact&theme=radical&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mamidipavani332&layout=donut&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🚀 MY PROJECTS
+## 🐍 CONTRIBUTION GRAPH
 
-| Project | Description |
-|---|---|
-| 🏥 Hospital Management System | Hospital administration |
-| 📊 Student Analytics Platform | Student performance analysis |
-| 💻 Web Development | Creative web applications |
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Mamidipavani332&theme=tokyo-night&hide_border=true&area=true"/>
+
+</div>
 
 ---
+
+<!-- ================= GOALS ================= -->
 
 ## 🎯 MY GOALS
 
-- 📚 Master Programming.
-- 🌐 Build Real-World Projects.
-- 💡 Improve Coding Skills.
+- 📚 Master Programming Fundamentals.
+- 🌐 Build Real-World Applications.
+- 🧠 Improve Logical Thinking.
 - 🤝 Contribute to Open Source.
-- 💼 Become a Professional Developer.
+- 🚀 Create Innovative Projects.
+- 💼 Become a Successful Software Engineer.
 
 ---
+
+<!-- ================= CONNECT ================= -->
 
 ## 🌐 CONNECT WITH ME
 
@@ -88,12 +158,24 @@
 
 ---
 
+<!-- ================= VISITORS ================= -->
+
 <div align="center">
 
-### 💜 MY MOTTO
+<img src="https://komarev.com/ghpvc/?username=Mamidipavani332&label=PROFILE%20VIEWS&color=blueviolet&style=for-the-badge"/>
 
-**Dream Big | Work Hard | Keep Coding | Never Stop Learning**
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,50:FF69B4,100:00C9FF&height=120&section=footer" width="100%"/>
+---
+
+<!-- ================= FOOTER ================= -->
+
+<div align="center">
+
+### 💙 MY CODING PHILOSOPHY
+
+# "DREAM BIG. CODE BIGGER. NEVER STOP LEARNING."
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:6A00F4,100:00D4FF&height=130&section=footer"/>
 
 </div>
